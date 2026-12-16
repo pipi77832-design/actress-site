@@ -6,7 +6,7 @@ fetch("data/items.json").then(r=>r.json()).then(items=>{
   if(!x){document.title="女優紹介｜女優ガイド";detail.innerHTML="<h1>ページが見つかりません</h1><p><a href=\"index.html\">一覧へ戻る</a></p>";return;}
   document.title=`${x.name}｜女優ガイド`;
   const facts=[];
-  const age=ageFromBirthday(x.birthday);if(age)facts.push(["年齢",age]);
+  const age=x.age||ageFromBirthday(x.birthday);if(age)facts.push(["年齢",age]);
   if(x.height)facts.push(["身長",x.height]);
   if(x.debutDate)facts.push(["デビュー日",x.debutDate]);
   const images=Array.isArray(x.images)&&x.images.length?x.images:[x.image].filter(Boolean);
