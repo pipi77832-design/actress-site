@@ -1,59 +1,11 @@
-const escapeHtml = (value) =>
-  String(value ?? "").replace(/[&<>"']/g, (char) => ({
-    "&": "&amp;",
-    "<": "&lt;",
-    ">": "&gt;",
-    '"': "&quot;",
-    "'": "&#39;"
-  })[char]);
-
-const grid = document.getElementById("grid");
-const pagerEl = document.getElementById("pager");
-
-// ページ1〜3は既存の物理ファイル(index.html/page2.html/page3.html)のURLを維持する。
-// 4ページ目以降はファイルを増やさず、index.html?page=Nで自動的に成立させる。
-function pageHref(n) {
-  if (n === 1) return "index.html";
-  if (n === 2) return "page2.html";
-  if (n === 3) return "page3.html";
-  return `index.html?page=${n}`;
-}
-
-function resolveCurrentPage() {
-  const queryPage = Number(new URLSearchParams(location.search).get("page"));
-  if (Number.isFinite(queryPage) && queryPage > 0) return queryPage;
-  return Number(document.body.dataset.page || 1);
-}
-
-function renderPager(page, totalPages) {
-  if (!pagerEl) return;
-  let html = "";
-  if (page > 1) html += `<a href="${pageHref(page - 1)}">前へ</a>`;
-  if (page < totalPages) html += `<a href="${pageHref(page + 1)}">次へ</a>`;
-  pagerEl.innerHTML = html;
-}
-
-// 新システムが追加した作品(communityNoteを持つ)は「選択画像の1枚目+一言」のみのカードにする。
-// images(選択順の配列)の先頭を一覧カードの画像として使う。枚数は固定しない。
-// このカードの構造・表示仕様には今回手を加えない。
-//
-// 既存の女優一覧カードは、画像+名前+「詳しく見る」ボタンのみを表示する。
-// 読み・生年月日・身長・B/W/H・カップ等のプロフィール詳細は詳細ページ(detail.js)側だけに表示する。
-function renderCard(item) {
-  if (typeof item.communityNote === "string") {
-    const firstImage = Array.isArray(item.images) && item.images.length > 0 ? item.images[0] : "";
-    return `<a class="card card-new" href="detail.html?id=${encodeURIComponent(item.id)}"><img src="${escapeHtml(firstImage)}" alt=""><div class="card-body"><p class="desc">${escapeHtml(item.communityNote)}</p><span class="button">詳しく見る</span></div></a>`;
-  }
-
-  return `<article class="card"><img src="${escapeHtml(item.image)}" alt=""><div class="card-body"><h2>${escapeHtml(item.title)}</h2><a class="button" href="detail.html?id=${encodeURIComponent(item.id)}">詳しく見る</a></div></article>`;
-}
-
-fetch("data/items.json")
-  .then((r) => r.json())
-  .then((items) => {
-    const page = resolveCurrentPage();
-    const totalPages = Math.max(1, Math.ceil(items.length / 10));
-    const shown = items.slice((page - 1) * 10, page * 10);
-    grid.innerHTML = shown.map(renderCard).join("");
-    renderPager(page, totalPages);
-  });
+const escapeHtml=(v)=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const grid=document.getElementById("grid"),pagerEl=document.getElementById("pager");
+function pageHref(n){return n===1?"index.html":n===2?"page2.html":n===3?"page3.html":`index.html?page=${n}`;}
+function currentPage(){const q=Number(new URLSearchParams(location.search).get("page"));return Number.isFinite(q)&&q>0?q:Number(document.body.dataset.page||1);}
+function ageFromBirthday(s){const m=String(s||"").match(/(\d{4})年(\d{1,2})月(\d{1,2})日/);if(!m)return "";const now=new Date();let age=now.getFullYear()-Number(m[1]);if(now.getMonth()+1<Number(m[2])||(now.getMonth()+1===Number(m[2])&&now.getDate()<Number(m[3])))age--;return `${age}歳`;}
+function profileLine(x){return [ageFromBirthday(x.birthday),x.height||""].filter(Boolean).join(" / ");}
+fetch("data/items.json").then(r=>r.json()).then(items=>{
+  const page=currentPage(),total=Math.max(1,Math.ceil(items.length/10));
+  grid.innerHTML=items.slice((page-1)*10,page*10).map(x=>`<article class="card"><img src="${escapeHtml(x.image)}" alt=""><div class="card-body"><h2>${escapeHtml(x.name)}</h2><p class="ruby">${escapeHtml(x.ruby||"")}</p><p class="meta">${escapeHtml(profileLine(x))}</p><a class="button" href="detail.html?id=${encodeURIComponent(x.id)}">詳しく見る</a></div></article>`).join("");
+  let html="";if(page>1)html+=`<a href="${pageHref(page-1)}">前へ</a>`;if(page<total)html+=`<a href="${pageHref(page+1)}">次へ</a>`;pagerEl.innerHTML=html;
+});

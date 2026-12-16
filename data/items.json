@@ -1,340 +1,226 @@
 [
   {
-    "id": 31,
-    "images": [
-      "assets/fz-31-1.jpg",
-      "assets/fz-31-2.jpg"
-    ],
-    "communityNote": "こういう感じ好きな人いる？",
-    "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Famateur%2Fcontent%2F%3Fid%3Ddeas049&af_id=kwiiko-990&ch=api"
-  },
-  {
     "id": 1,
-    "title": "石川澪",
+    "name": "石川澪",
     "ruby": "いしかわみお",
     "image": "assets/actress-01.jpg",
     "height": "158cm",
-    "bust": "82",
-    "cup": "B",
-    "waist": "58",
-    "hip": "86"
+    "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmimk00267&af_id=kwiiko-990&ch=api"
   },
   {
     "id": 2,
-    "title": "河北彩花（河北彩伽）",
+    "name": "河北彩花（河北彩伽）",
     "ruby": "かわきたさいか",
     "image": "assets/actress-02.jpg",
     "height": "169cm",
-    "bust": "87",
-    "cup": "E",
-    "waist": "57",
-    "hip": "86"
+    "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsnos00003&af_id=kwiiko-990&ch=api"
   },
   {
     "id": 3,
-    "title": "未歩なな",
+    "name": "未歩なな",
     "ruby": "みほなな",
     "image": "assets/actress-03.jpg",
-    "height": "156cm",
-    "bust": "86",
-    "cup": "D",
-    "waist": "56",
-    "hip": "85"
+    "height": "156cm"
   },
   {
     "id": 4,
-    "title": "楓カレン",
+    "name": "楓カレン",
     "ruby": "かえでかれん",
     "image": "assets/actress-04.jpg",
     "birthday": "1999年8月25日",
     "height": "162cm",
-    "bust": "82",
-    "cup": "D",
-    "waist": "59",
-    "hip": "81"
+    "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dipzz00932&af_id=kwiiko-990&ch=api"
   },
   {
     "id": 5,
-    "title": "七沢みあ",
+    "name": "七沢みあ",
     "ruby": "ななさわみあ",
     "image": "assets/actress-05.jpg",
     "birthday": "1998年12月13日",
     "height": "145cm",
-    "bust": "79",
-    "cup": "C",
-    "waist": "54",
-    "hip": "80"
+    "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmida00632&af_id=kwiiko-990&ch=api"
   },
   {
     "id": 6,
-    "title": "八木奈々",
+    "name": "八木奈々",
     "ruby": "やぎなな",
     "image": "assets/actress-06.jpg",
     "birthday": "2000年9月3日",
-    "height": "156cm",
-    "bust": "82",
-    "cup": "E",
-    "waist": "56",
-    "hip": "86"
+    "height": "156cm"
   },
   {
     "id": 7,
-    "title": "小野六花",
+    "name": "小野六花",
     "ruby": "おのりっか",
     "image": "assets/actress-07.jpg",
     "birthday": "2002年2月14日",
     "height": "148cm",
-    "bust": "84",
-    "cup": "C",
-    "waist": "58",
-    "hip": "86"
+    "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmihd00017&af_id=kwiiko-990&ch=api"
   },
   {
     "id": 8,
-    "title": "伊藤舞雪",
+    "name": "伊藤舞雪",
     "ruby": "いとうまゆき",
     "image": "assets/actress-08.jpg",
-    "bust": "88",
-    "cup": "F",
-    "waist": "54",
-    "hip": "89"
+    "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dcawb00068&af_id=kwiiko-990&ch=api"
   },
   {
     "id": 9,
-    "title": "天使もえ",
+    "name": "天使もえ",
     "ruby": "あまつかもえ",
     "image": "assets/actress-09.jpg",
     "birthday": "1994年7月10日",
     "height": "155cm",
-    "bust": "84",
-    "waist": "57",
-    "hip": "82"
+    "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dssni00421&af_id=kwiiko-990&ch=api"
   },
   {
     "id": 10,
-    "title": "葵つかさ",
+    "name": "葵つかさ",
     "ruby": "あおいつかさ",
     "image": "assets/actress-10.jpg",
     "birthday": "1990年8月14日",
-    "height": "163cm",
-    "bust": "88",
-    "cup": "E",
-    "waist": "58",
-    "hip": "86"
+    "height": "163cm"
   },
   {
     "id": 11,
-    "title": "山岸あや花（山岸逢花）",
+    "name": "山岸あや花（山岸逢花）",
     "ruby": "やまぎしあやか（やまぎしあいか）",
     "image": "assets/actress-11.jpg",
     "birthday": "1992年11月30日",
-    "height": "161cm",
-    "bust": "82",
-    "cup": "C",
-    "waist": "59",
-    "hip": "86"
+    "height": "161cm"
   },
   {
     "id": 12,
-    "title": "つぼみ",
+    "name": "つぼみ",
     "ruby": "つぼみ",
     "image": "assets/actress-12.jpg",
     "birthday": "1987年12月25日",
-    "height": "160cm",
-    "bust": "84",
-    "cup": "D",
-    "waist": "58",
-    "hip": "85"
+    "height": "160cm"
   },
   {
     "id": 13,
-    "title": "波多野結衣",
+    "name": "波多野結衣",
     "ruby": "はたのゆい",
     "image": "assets/actress-13.jpg",
     "birthday": "1988年5月24日",
     "height": "163cm",
-    "bust": "88",
-    "cup": "E",
-    "waist": "59",
-    "hip": "85"
+    "affiliateUrl": "https://www.mgstage.com/product/product_detail/263NACR-583/?aff=6CTYEFF242SYTHKPMZPZS52TE4"
   },
   {
     "id": 14,
-    "title": "JULIA",
+    "name": "JULIA",
     "ruby": "じゅりあ",
     "image": "assets/actress-14.jpg",
     "birthday": "1987年5月25日",
-    "height": "158cm",
-    "bust": "102",
-    "cup": "J",
-    "waist": "55",
-    "hip": "84"
+    "height": "158cm"
   },
   {
     "id": 15,
-    "title": "吉高寧々",
+    "name": "吉高寧々",
     "ruby": "よしたかねね",
     "image": "assets/actress-15.jpg",
     "birthday": "1995年12月1日",
-    "height": "155cm",
-    "bust": "84",
-    "cup": "C",
-    "waist": "56",
-    "hip": "85"
+    "height": "155cm"
   },
   {
     "id": 16,
-    "title": "桃乃木かな",
+    "name": "桃乃木かな",
     "ruby": "もものぎかな",
     "image": "assets/actress-16.jpg",
     "birthday": "1996年12月24日",
-    "height": "153cm",
-    "bust": "80",
-    "waist": "54",
-    "hip": "80"
+    "height": "153cm"
   },
   {
     "id": 17,
-    "title": "明里つむぎ",
+    "name": "明里つむぎ",
     "ruby": "あかりつむぎ",
     "image": "assets/actress-17.jpg",
     "birthday": "1998年3月31日",
     "height": "155cm",
-    "bust": "80",
-    "cup": "B",
-    "waist": "58",
-    "hip": "83"
+    "affiliateUrl": "https://www.mgstage.com/product/product_detail/406FNS-193/?aff=6CTYEFF242SYTHKPMZPZS52TE4"
   },
   {
     "id": 18,
-    "title": "相沢みなみ",
+    "name": "相沢みなみ",
     "ruby": "あいざわみなみ",
     "image": "assets/actress-18.jpg",
-    "birthday": "1996年6月14日",
-    "bust": "80",
-    "cup": "C",
-    "waist": "54",
-    "hip": "82"
+    "birthday": "1996年6月14日"
   },
   {
     "id": 19,
-    "title": "三上悠亜",
+    "name": "三上悠亜",
     "ruby": "みかみゆあ",
     "image": "assets/actress-19.jpg",
     "birthday": "1993年8月16日",
-    "height": "159cm",
-    "bust": "84",
-    "cup": "F",
-    "waist": "58",
-    "hip": "88"
+    "height": "159cm"
   },
   {
     "id": 20,
-    "title": "深田えいみ",
+    "name": "深田えいみ",
     "ruby": "ふかだえいみ",
     "image": "assets/actress-20.jpg",
     "birthday": "1998年3月18日",
     "height": "158cm",
-    "bust": "88",
-    "waist": "59",
-    "hip": "91"
+    "affiliateUrl": "https://www.mgstage.com/product/product_detail/224CMD-026/?aff=6CTYEFF242SYTHKPMZPZS52TE4"
   },
   {
     "id": 21,
-    "title": "美谷朱音（美谷朱里）",
+    "name": "美谷朱音（美谷朱里）",
     "ruby": "みたにあかね（みたにあかり）",
     "image": "assets/actress-21.jpg",
     "birthday": "1997年4月15日",
-    "height": "166cm",
-    "bust": "83",
-    "cup": "E",
-    "waist": "58",
-    "hip": "86"
-  },
-  {
-    "id": 22,
-    "title": "松本いちか",
-    "ruby": "まつもといちか",
-    "image": "assets/actress-22.jpg",
-    "height": "153cm",
-    "bust": "83",
-    "cup": "C",
-    "waist": "55",
-    "hip": "82"
+    "height": "166cm"
   },
   {
     "id": 23,
-    "title": "本庄鈴",
+    "name": "本庄鈴",
     "ruby": "ほんじょうすず",
     "image": "assets/actress-23.jpg",
     "birthday": "1997年1月12日",
     "height": "165cm",
-    "bust": "85",
-    "cup": "C",
-    "waist": "59",
-    "hip": "88"
+    "affiliateUrl": "https://www.mgstage.com/product/product_detail/107STAR-980/?aff=6CTYEFF242SYTHKPMZPZS52TE4"
   },
   {
     "id": 24,
-    "title": "藤森里穂",
+    "name": "藤森里穂",
     "ruby": "ふじもりりほ",
     "image": "assets/actress-24.jpg",
     "birthday": "1996年12月3日",
-    "height": "160cm",
-    "bust": "86",
-    "cup": "G",
-    "waist": "60",
-    "hip": "88"
+    "height": "160cm"
   },
   {
     "id": 25,
-    "title": "宮下玲奈",
+    "name": "宮下玲奈",
     "ruby": "みやしたれな",
-    "image": "assets/actress-25.jpg",
-    "bust": "83",
-    "cup": "D",
-    "waist": "57",
-    "hip": "85"
+    "image": "assets/actress-25.jpg"
   },
   {
     "id": 26,
-    "title": "田野憂",
+    "name": "田野憂",
     "ruby": "たのゆう",
     "image": "assets/actress-26.jpg"
   },
   {
-    "id": 27,
-    "title": "瀬戸環奈",
-    "ruby": "せとかんな",
-    "image": "assets/actress-27.jpg"
-  },
-  {
     "id": 28,
-    "title": "小倉由菜",
+    "name": "小倉由菜",
     "ruby": "おぐらゆな",
     "image": "assets/actress-28.jpg",
     "birthday": "1998年11月5日",
     "height": "155cm",
-    "bust": "83",
-    "cup": "D",
-    "waist": "58",
-    "hip": "85"
+    "affiliateUrl": "https://www.mgstage.com/product/product_detail/107STARS-355/?aff=6CTYEFF242SYTHKPMZPZS52TE4"
   },
   {
     "id": 29,
-    "title": "新ありな",
+    "name": "新ありな",
     "ruby": "あらたありな",
     "image": "assets/actress-29.jpg"
   },
   {
     "id": 30,
-    "title": "miru",
+    "name": "miru",
     "ruby": "みる",
     "image": "assets/actress-30.jpg",
     "birthday": "1999年11月29日",
-    "bust": "82",
-    "cup": "E",
-    "waist": "54",
-    "hip": "84"
+    "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsnos00177&af_id=kwiiko-990&ch=api"
   }
 ]
