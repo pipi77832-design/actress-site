@@ -1,5 +1,15 @@
 [
   {
+    "id": 32,
+    "name": "柚晴あかり",
+    "ruby": "ゆずはあかり",
+    "image": "assets/actress-32.jpg",
+    "age": "24歳",
+    "height": "150cm",
+    "debutDate": "2026年12月30日",
+    "affiliateUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Didpc00048&af_id=kwiiko-990&ch=api"
+  },
+  {
     "id": 31,
     "name": "天音うる",
     "ruby": "あまねうる",
