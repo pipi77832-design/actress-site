@@ -8,7 +8,6 @@ fetch(`data/items.json?t=${Date.now()}`,{cache:"no-store"}).then(r=>r.json()).th
   const facts=[];
   const age=x.age||ageFromBirthday(x.birthday);if(age)facts.push(["年齢",age]);
   if(x.height)facts.push(["身長",x.height]);
-  if(x.debutDate)facts.push(["デビュー日",x.debutDate]);
   const images=Array.isArray(x.images)&&x.images.length?x.images:[x.image].filter(Boolean);
   const link=x.affiliateUrl?`<p class="detail-link-wrap"><a class="button detail-link" href="${escapeHtml(x.affiliateUrl)}" rel="noopener noreferrer">こちらから</a></p>`:"";
   detail.innerHTML=`<div class="detail-layout"><div class="detail-images">${images.map(img=>`<img src="${escapeHtml(img)}" alt="">`).join("")}</div><div><h1>${escapeHtml(x.name)}</h1><p class="ruby">${escapeHtml(x.ruby||"")}</p><dl>${facts.map(d=>`<dt>${escapeHtml(d[0])}</dt><dd>${escapeHtml(d[1])}</dd>`).join("")}</dl>${link}</div></div>`;
